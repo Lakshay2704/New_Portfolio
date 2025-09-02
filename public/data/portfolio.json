@@ -1,0 +1,235 @@
+{
+  "statusCode": 200,
+  "success": true,
+  "message": "Portfolio data processed successfully",
+  "data": {
+    "personalInfo": {
+      "name": "Lakshay Sheokand",
+      "title": "Fullstack Developer",
+      "summary": "A passionate coder exploring automation and looking out to build cool stuff."
+    },
+    "experience": [
+      {
+        "company": "Growth Natives",
+        "title": "Software Development Intern",
+        "dates": "Sept 2023 - May 2025",
+        "achievements": [
+          "Developed a Proof of Concept (POC) for Single Sign-On (SSO) integration and successfully demoed it across the organization, enhancing secure user access management.",
+          "Implemented white-labeling of the DigGrowth platform for multiple clients, enabling brand-specific customization and faster client onboarding.",
+          "Created middleware for seamless integration with different third-party connectors, improving interoperability and reducing integration time.",
+          "Integrated and deployed DiGGi chat within DigGrowth, improving client communication and user engagement.",
+          "Awarded ‘Best Intern’ and a PPO offer for exceptional contributions, ownership, and impact on product development."
+        ]
+      }
+    ],
+    "education": [
+      {
+        "institution": "Punjab Engineering College (PEC), Chandigarh",
+        "degree": "B.Tech Electronics and Communication Engineering",
+        "dates": "2021-2025",
+        "cgpa": "8/10"
+      },
+      {
+        "institution": "Guru Nanak Public School",
+        "degree": "Senior Secondary (PCM)",
+        "dates": "2020-2021",
+        "cgpa": "90.6%"
+      },
+      {
+        "institution": "Air Force School 3BRD",
+        "degree": "Secondary",
+        "dates": "2018-2019",
+        "cgpa": "93.2%"
+      }
+    ],
+    "projects": [],
+    "skills": [
+    ],
+    "socialLinks": {
+      "github": "https://github.com/Lakshay2704",
+      "linkedin": "https://www.linkedin.com/in/lakshay-sheokand-88022a232/",
+      "email": "lakshaysheokand03@gmail.com",
+      "phone": "+91-9467136155"
+    },
+    "insights": {
+      "topSkills": [
+        {
+          "name": "Flutter",
+          "category": "Mobile",
+          "proficiency": 75,
+          "justification": "Professional experience at PMStack with 120+ beta users achieved, plus Travel Companion App with 360+ users."
+        },
+        {
+          "name": "Node.js",
+          "category": "Backend",
+          "proficiency": 70,
+          "justification": "Founding Engineer role at 2nd Swap with 12+ RESTful endpoints and real-time systems implementation."
+        },
+        {
+          "name": "C++",
+          "category": "Backend",
+          "proficiency": 60,
+          "justification": "Used in RealmWeaver with 80 commits and complex game development with AI integration."
+        },
+        {
+          "name": "JavaScript",
+          "category": "Frontend",
+          "proficiency": 85,
+          "justification": "Used across multiple projects including web development and full-stack applications."
+        },
+        {
+          "name": "C",
+          "category": "Systems",
+          "proficiency": 60,
+          "justification": "Strong foundation with projects like The Vindication (107 commits) and Image Filtration Program."
+        }
+      ],
+      "technicalProfile": {
+        "primaryStack": ["Node.js", "Docker", "PostgreSQL", "MongoDB"],
+        "secondaryStack": [
+          "C++",
+          "C",
+          "JavaScript",
+          "TypeScript",
+          "Python",
+          "Express.js",
+          "React.js"
+        ],
+        "languages": [
+          {
+            "name": "JavaScript",
+            "proficiency": "high"
+          },
+          {
+            "name": "C++",
+            "proficiency": "high"
+          },
+          {
+            "name": "C",
+            "proficiency": "high"
+          },
+          {
+            "name": "Python",
+            "proficiency": "medium"
+          },
+          {
+            "name": "TypeScript",
+            "proficiency": "medium"
+          }
+        ],
+        "methodologies": [
+          "Agile Development",
+          "Distributed Systems Design",
+          "RESTful API Design",
+          "Microservices Architecture",
+          "CI/CD",
+          "Test-Driven Development"
+        ],
+        "strengths": [
+          "Backend Development ( Node.js)",
+          "Mobile App Development (Flutter)",
+          "Distributed Systems Architecture",
+          "AI-Driven Application Development",
+          "Full-Stack Development",
+          "System Design & Scalability",
+          "CLI Tool Development"
+        ],
+        "growthAreas": [
+          "Cloud Platform Expertise (AWS/GCP)",
+          "Advanced Machine Learning",
+          "DevOps & Infrastructure Management",
+          "Frontend Framework Mastery"
+        ]
+      },
+      "careerTrajectory": "Rapidly advancing software engineer with strong foundation in backend development, mobile applications, and distributed systems. Demonstrated ability to lead projects and deliver scalable solutions in startup environments.",
+      "careerRecommendations": {
+        "nextSteps": [
+          "Pursue cloud certifications (AWS/GCP) to complement distributed systems expertise",
+          "Deepen machine learning knowledge to enhance AI integration capabilities",
+          "Seek technical leadership roles to leverage project management experience",
+          "Contribute to open-source distributed systems projects"
+        ],
+        "potentialRoles": [
+          "Senior Backend Engineer",
+          "Distributed Systems Engineer",
+          "Full-Stack Developer",
+          "Mobile Application Developer",
+          "Technical Lead",
+          "DevOps Engineer",
+          "Solutions Architect"
+        ],
+        "skillsToAcquire": [
+          "Advanced cloud computing (AWS/GCP/Azure)",
+          "Kubernetes and container orchestration",
+          "Advanced machine learning and AI",
+          "Technical leadership and mentoring",
+          "Advanced system design patterns"
+        ]
+      },
+      "summary": {
+        "strengths_analysis": "Strong technical foundation with expertise in Go, distributed systems, and mobile development. Proven ability to build scalable backend systems and deliver user-focused applications. Excellent track record of contributing to both startup environments and open-source projects.",
+        "career_trajectory": "Ascending rapidly from foundational programming to complex distributed systems and leadership roles. Strong entrepreneurial mindset with founding engineer experience and significant campus involvement.",
+        "technical_focus": "Backend-heavy with strong distributed systems knowledge, complemented by mobile development skills and AI integration capabilities. Well-positioned for senior engineering roles.",
+        "learning_recommendations": "Focus on cloud platforms, advanced ML/AI, and technical leadership skills to advance to senior/lead positions in the next 2-3 years."
+      }
+    },
+    "techStack": [
+      {
+        "name": "Flutter",
+        "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg"
+      },
+      {
+        "name": "Node.js",
+        "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg"
+      },
+      {
+        "name": "C++",
+        "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg"
+      },
+      {
+        "name": "JavaScript",
+        "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg"
+      },
+      {
+        "name": "TypeScript",
+        "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg"
+      },
+      {
+        "name": "Python",
+        "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg"
+      },
+      {
+        "name": "C",
+        "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg"
+      },
+      {
+        "name": "MongoDB",
+        "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg"
+      },
+      {
+        "name": "PostgreSQL",
+        "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg"
+      },
+      {
+        "name": "Docker",
+        "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg"
+      },
+      {
+        "name": "Express.js",
+        "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg"
+      },
+      {
+        "name": "React.js",
+        "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg"
+      },
+      {
+        "name": "Figma",
+        "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg"
+      },
+      {
+        "name": "Git",
+        "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg"
+      }
+    ]
+  }
+}
